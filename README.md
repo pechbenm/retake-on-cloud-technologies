@@ -28,6 +28,9 @@
 Деплой
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/8bdcda6f-5c4a-421e-b82e-a0b05b8ae88e" />
 
+Страница в браузере
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/546a78ac-2ddd-41bd-bd3c-33cf39c11e29" />
+
 Проверка ingress
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/9e0ff400-6bc9-4e83-a9b5-56e44b90144f" />
 
